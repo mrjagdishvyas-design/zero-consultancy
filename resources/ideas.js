@@ -1,0 +1,1 @@
+document.getElementById('ideaFilter').addEventListener('change',e=>{document.querySelectorAll('[data-idea]').forEach(c=>c.hidden=e.target.value!=='all'&&c.dataset.idea!==e.target.value)});
