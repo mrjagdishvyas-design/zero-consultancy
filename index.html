@@ -92,6 +92,17 @@ footer{background:#0d2948;padding:24px 0 60px;border-top:1px solid #ffffff20}
 /* Additive approvals and scheme directory */
 .zc-added .card{min-width:0}.zc-added .card h3{margin:0 0 12px;overflow-wrap:anywhere}.zc-added .card p{flex:none}.zc-added .zc-approval{gap:4px}.zc-added details{width:100%;margin:12px 0;border-top:1px solid var(--line);padding-top:12px}.zc-added summary{cursor:pointer;color:var(--navy);font-weight:750;font-size:14px;line-height:1.5}.zc-added details[open] summary{margin-bottom:12px}.zc-added dl{margin:10px 0;font-size:14px}.zc-added dt{font-weight:750;color:var(--navy);margin-top:12px}.zc-added dd{margin:4px 0 10px;color:var(--muted)}.zc-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:auto;padding-top:14px;width:100%}.zc-added .service-enquiry{margin-top:0;white-space:normal}.zc-detail-link{color:var(--green-dark);font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:3px}.zc-directory-tools{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:12px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px}.zc-directory-tools label{display:block;font-size:13px;font-weight:750;margin-bottom:5px;color:var(--navy)}.zc-directory-tools input,.zc-directory-tools select{width:100%;background:#fff;border:1px solid #b6c8d5;border-radius:7px;padding:12px;font-size:15px;color:var(--ink)}.zc-directory-status{font-size:13px;margin:14px 0 16px;color:var(--muted);font-weight:650}.zc-scheme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.zc-scheme{border-left:4px solid var(--green);display:flex;flex-direction:column}.zc-scheme[hidden]{display:none}.zc-category{font-size:12px;color:var(--green-dark);font-weight:800;display:block;margin:0 0 8px}.zc-benefits{background:#f0f7f3;border-radius:8px;padding:12px;font-size:14px;color:var(--navy)}.zc-benefits b{display:block;margin-bottom:4px}.zc-added .zc-benefits p{color:var(--ink)}.zc-source-links{display:flex;flex-wrap:wrap;gap:10px}.zc-disclaimer{font-size:13px;color:var(--muted);margin:26px 0 0;padding:15px;border:1px solid var(--line);border-radius:9px;background:#fff}.zc-directory-jump{display:flex;justify-content:center;margin-top:24px}@media(max-width:1450px){header nav{display:none;position:absolute;top:100%;left:-4.35%;right:-4.35%;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;max-height:70vh;overflow-y:auto}.nav.open nav{display:flex}.menu{display:block}}@media(max-width:760px){.zc-scheme-grid,.zc-directory-tools{grid-template-columns:1fr}.zc-added .card{padding:20px}.zc-directory-tools{padding:12px}}
 </style>
+
+<style id="zc-analytics-style">
+#zc-analytics-choice[hidden]{display:none!important}
+#zc-analytics-choice{position:fixed;z-index:10000;bottom:18px;left:18px;width:min(390px,calc(100vw - 36px));padding:16px;border:1px solid #d5e1df;border-radius:14px;background:#fff;color:#0b2445;box-shadow:0 8px 30px #0b24452b;font-size:14px;line-height:1.5}
+#zc-analytics-choice p{margin:0 0 12px;color:#0b2445}
+#zc-analytics-choice button,#zc-analytics-settings{font:inherit;cursor:pointer}
+#zc-analytics-choice button{padding:8px 12px;border-radius:7px;border:1px solid #157f44;background:#fff;color:#126538;font-weight:700}
+#zc-analytics-choice button:first-of-type{background:#126538;color:#fff}
+#zc-analytics-settings{background:none;border:0;color:inherit;text-decoration:underline;padding:3px 0}
+@media(max-width:600px){#zc-analytics-choice{bottom:83px;left:12px;width:calc(100vw - 24px);font-size:13px}}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="container"><span class="location" data-en="Based in Amet, Rajasthan • Serving clients across Rajasthan" data-hi="आमेट, राजस्थान • पूरे राजस्थान में सेवाएँ">Based in Amet, Rajasthan • Serving clients across Rajasthan</span><div class="top-contact"><a href="tel:+919799103904">Call: +91 97991 03904</a><a class="email" href="mailto:Mr.Jagdishvyas@gmail.com">Mr.Jagdishvyas@gmail.com</a></div></div></div><header><div class="container nav" id="nav">
@@ -170,7 +181,12 @@ footer{background:#0d2948;padding:24px 0 60px;border-top:1px solid #ffffff20}
  </div>
 </section>
 </main>
-<footer><div class="container foot"><div><b>ZERO CONSULTANCY</b><br><span data-en="Practical business guidance in Rajasthan." data-hi="राजस्थान में व्यावहारिक व्यावसायिक मार्गदर्शन।">Practical business guidance in Rajasthan.</span></div><div>© <span id="year"></span> Zero Consultancy. All rights reserved.</div></div></footer>
+<footer><div class="container foot"><div><b>ZERO CONSULTANCY</b><br><span data-en="Practical business guidance in Rajasthan." data-hi="राजस्थान में व्यावहारिक व्यावसायिक मार्गदर्शन।">Practical business guidance in Rajasthan.</span></div><div>© <span id="year"></span> Zero Consultancy. All rights reserved.<br><button type="button" id="zc-analytics-settings" data-en="Analytics privacy choices" data-hi="Analytics गोपनीयता विकल्प">Analytics privacy choices</button></div></div></footer>
+
+<aside id="zc-analytics-choice" role="region" aria-label="Analytics preferences" hidden>
+<p data-en="We use Google Analytics to understand visits and service enquiries. Analytics is optional; your form details are not sent to Analytics." data-hi="हम वेबसाइट विज़िट और सेवा संबंधी क्लिक समझने के लिए Google Analytics का उपयोग करते हैं। यह वैकल्पिक है; आपके फॉर्म की निजी जानकारी Analytics को नहीं भेजी जाती।">We use Google Analytics to understand visits and service enquiries. Analytics is optional; your form details are not sent to Analytics.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="zc-analytics-allow" data-en="Allow analytics" data-hi="अनुमति दें">Allow analytics</button><button type="button" id="zc-analytics-deny" data-en="No thanks" data-hi="नहीं, धन्यवाद">No thanks</button></div>
+</aside>
 <a class="wa" id="waLink" href="#contact">WhatsApp</a>
 <dialog class="lightbox" id="lightbox" aria-label="Enlarged photograph"><button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close photo viewer">×</button><button class="lightbox-arrow prev" id="lightPrev" type="button" aria-label="Previous photograph">❮</button><figure><img id="lightImage" alt=""><figcaption id="lightCaption"></figcaption></figure><button class="lightbox-arrow next" id="lightNext" type="button" aria-label="Next photograph">❯</button></dialog><script>
 /* IMPORTANT: Replace this with your WhatsApp number, country code included, digits only. Example: 919876543210 */
@@ -186,7 +202,7 @@ document.getElementById("enquiryForm").addEventListener("submit",e=>{
  e.preventDefault();
  if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp number in index.html before using the enquiry form.");return;}
  const msg=`ZERO CONSULTANCY | New Website Enquiry\nName: ${document.getElementById("name").value}\nMobile: ${document.getElementById("phone").value}\nCity / District: ${document.getElementById("district").value}\nService: ${document.getElementById("service").value}\nRequirement: ${document.getElementById("message").value}`;
- const digits=document.getElementById("phone").value.replace(/\D/g,""); if(digits.length<10||digits.length>15){document.getElementById("phone").setCustomValidity("Enter a valid phone number with 10–15 digits.");document.getElementById("phone").reportValidity();return;} window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+ const digits=document.getElementById("phone").value.replace(/\D/g,""); if(digits.length<10||digits.length>15){document.getElementById("phone").setCustomValidity("Enter a valid phone number with 10–15 digits.");document.getElementById("phone").reportValidity();return;} if(typeof window.zcTrackEnquiry==="function")window.zcTrackEnquiry(); window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
 });
 document.getElementById("waLink").addEventListener("click",e=>{if(WHATSAPP_NUMBER.includes("X")){e.preventDefault();alert("Please add your WhatsApp number in index.html before publishing.");}else{e.currentTarget.href=`https://wa.me/${WHATSAPP_NUMBER}`;}});
 
@@ -244,5 +260,63 @@ updateMediaLanguage();resetTimer();
 
 <script>
 (function(){const input=document.getElementById("schemeSearch"),category=document.getElementById("schemeCategory"),cards=Array.from(document.querySelectorAll(".zc-scheme")),count=document.getElementById("schemeCount");function filter(){const q=input.value.trim().toLocaleLowerCase(),cat=category.value,hi=document.documentElement.lang==="hi";let n=0;cards.forEach(card=>{const show=(cat==="All"||card.dataset.category===cat)&&(!q||card.dataset.search.toLocaleLowerCase().includes(q));card.hidden=!show;if(show)n++;});count.textContent=hi?(n+" योजनाएं / नीतियां"):(n+" schemes / policies");input.placeholder=hi?"योजना, सब्सिडी या गतिविधि खोजें":"Search by scheme, subsidy or activity";}input.addEventListener("input",filter);category.addEventListener("change",filter);document.getElementById("langBtn").addEventListener("click",filter);filter();function revealHash(){const el=document.getElementById(location.hash.slice(1));if(el&&el.classList.contains("zc-scheme")){input.value="";category.value="All";filter();el.querySelector("details").open=true;el.scrollIntoView();}}window.addEventListener("hashchange",revealHash);revealHash();})();
+</script>
+
+<script id="zc-analytics">
+(function(){
+  'use strict';
+  const id='G-X21YMZMC01', key='zc_analytics_choice_v1', panel=document.getElementById('zc-analytics-choice');
+  const read=()=>{try{return localStorage.getItem(key)}catch(_){return null}};
+  const save=v=>{try{localStorage.setItem(key,v)}catch(_){}};
+  let enabled=false, started=false;
+  const safePage=location.origin+location.pathname;
+  function start(){
+    enabled=true;window['ga-disable-'+id]=false;
+    if(started)return;started=true;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+    window.gtag('js',new Date());
+    let ref='';try{if(document.referrer)ref=new URL(document.referrer).origin}catch(_){}
+    window.gtag('config',id,{page_location:safePage,page_referrer:ref,allow_google_signals:false,allow_ad_personalization_signals:false,send_page_view:true});
+    const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(tag);
+  }
+  function stop(){
+    enabled=false;window['ga-disable-'+id]=true;
+    for(const c of document.cookie.split(';')){const n=c.trim().split('=')[0];if(n==='_ga'||n.startsWith('_ga_')){for(const domain of ['',location.hostname,'.zeroconsultancy.in']){document.cookie=n+'=; Max-Age=0; path=/'+(domain?'; domain='+domain:'')}}}
+  }
+  function track(event,params={}){
+    if(!enabled||typeof window.gtag!=='function')return;
+    window.gtag('event',event,{...params,site_language:document.documentElement.lang==='hi'?'hi':'en',page_location:safePage});
+  }
+  function context(el){
+    const out={};const card=el.closest('.zc-scheme,.zc-approval');
+    if(card){
+      const title=card.querySelector('h3');
+      if(card.classList.contains('zc-scheme')){out.scheme_id=card.id;out.scheme_name=(title?.dataset.en||'').slice(0,100)}
+      else out.approval_name=(title?.dataset.en||'').slice(0,100);
+    }
+    const section=el.closest('section[id]');if(section)out.section_id=section.id;
+    return out;
+  }
+  document.getElementById('zc-analytics-allow').addEventListener('click',()=>{save('yes');panel.hidden=true;start()});
+  document.getElementById('zc-analytics-deny').addEventListener('click',()=>{save('no');panel.hidden=true;stop()});
+  document.getElementById('zc-analytics-settings').addEventListener('click',()=>{panel.hidden=false;document.getElementById('zc-analytics-allow').focus()});
+  if(read()==='yes')start();else if(read()==='no')stop();else panel.hidden=false;
+  document.addEventListener('click',e=>{
+    const el=e.target.closest('a,button');if(!el)return;
+    const href=el.getAttribute('href')||'',p=context(el);
+    if(el.id==='waLink'||/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href))track('whatsapp_click',p);
+    else if(/^tel:/i.test(href))track('call_click',p);
+    if(el.hasAttribute('data-service'))track('apply_click',{...p,service_name:el.dataset.service.slice(0,100)});
+    if(el.matches('.zc-detail-link')&&!/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href))track('official_portal_click',p);
+  },true);
+  document.addEventListener('toggle',e=>{
+    if(e.target.tagName!=='DETAILS'||!e.target.open)return;
+    if(e.target.closest('.zc-scheme'))track('scheme_detail_view',context(e.target));
+    else if(e.target.closest('.zc-approval'))track('approval_detail_view',context(e.target));
+  },true);
+  // Invoked by the existing validated form handler; no personal details are sent.
+  window.zcTrackEnquiry=function(){track('enquiry_whatsapp_open')};
+})();
 </script>
 </body></html>
