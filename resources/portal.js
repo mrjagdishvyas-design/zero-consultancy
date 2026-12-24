@@ -42,7 +42,8 @@
   document.addEventListener('click',e=>{
     const el=e.target.closest('a,button');if(!el)return;
     const href=el.getAttribute('href')||'',p=context(el);
-    if(el.id==='waLink'||/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href))track('whatsapp_click',p);
+    if(el.hasAttribute('data-channel'))track('whatsapp_channel_click',p);
+    else if(el.id==='waLink'||/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href))track('whatsapp_click',p);
     else if(/^tel:/i.test(href))track('call_click',p);
     if(el.hasAttribute('data-service'))track('apply_click',{...p,service_name:el.dataset.service.slice(0,100)});
     if(el.matches('.zc-detail-link')&&!/^https:\/\/(?:wa\.me|api\.whatsapp\.com)\//i.test(href))track('official_portal_click',p);

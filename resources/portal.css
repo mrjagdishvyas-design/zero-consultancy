@@ -7,3 +7,5 @@
 #zc-analytics-choice button:first-of-type{background:#126538;color:#fff}
 #zc-analytics-settings{background:none;border:0;color:inherit;text-decoration:underline;padding:3px 0}
 @media(max-width:600px){#zc-analytics-choice{bottom:83px;left:12px;width:calc(100vw - 24px);font-size:13px}}
+
+.channel-foot{font-weight:700;text-decoration:underline}.channel-callout{margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px;background:#edf5f1;border:1px solid #d4e5da;border-radius:10px}.channel-callout .btn{white-space:normal}
